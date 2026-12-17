@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080">
+  <rect width="1200" height="1080" fill="#f6f4ee"/>
+  <text x="72" y="82" fill="#6e6a60" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">MISHIE’S ONE STOP  /  BRAND DIRECTIONS</text>
+  <text x="72" y="139" fill="#24231f" font-family="Georgia,serif" font-size="38">A more considered mark for a one-stop patch studio.</text>
+  <line x1="72" y1="176" x2="1128" y2="176" stroke="#d8d3c7"/>
+  <!-- direction 1 -->
+  <rect x="72" y="211" width="1056" height="240" rx="8" fill="#fffdf8"/>
+  <text x="103" y="251" fill="#8c8678" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">01  /  THE WOVEN LABEL</text>
+  <g transform="translate(145 291)">
+    <path d="M18 3h83q13 0 13 13v82q0 13-13 13H18Q5 111 5 98V16Q5 3 18 3z" fill="#f26d4f"/>
+    <path d="M22 10h75q10 0 10 10v74q0 10-10 10H22Q12 104 12 94V20Q12 10 22 10z" fill="none" stroke="#ffe6cf" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+    <path d="M29 78V34h10l19 24 19-24h10v44H77V51L58 74 39 51v27z" fill="#fffaf1"/>
+  </g>
+  <text x="310" y="351" fill="#25241f" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-2">Mishie’s</text>
+  <text x="313" y="383" fill="#6e6a60" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="5">ONE STOP</text>
+  <text x="720" y="338" fill="#777267" font-family="Georgia,serif" font-size="18" font-style="italic">Friendly craft, polished presentation.</text>
+  <text x="720" y="367" fill="#777267" font-family="Arial,sans-serif" font-size="13">The stitched label becomes a clear, ownable icon.</text>
+  <!-- direction 2 -->
+  <rect x="72" y="477" width="1056" height="240" rx="8" fill="#e9e6dc"/>
+  <text x="103" y="517" fill="#777267" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">02  /  THE THREAD MONOGRAM</text>
+  <g transform="translate(145 555)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 91V20q0-9 9-9h15l23 30 23-30h15q9 0 9 9v71" stroke="#2e4c46" stroke-width="13"/>
+    <path d="M103 74c20-4 28 7 20 19-7 10-25 8-24-4 1-8 12-11 21-9" stroke="#f26d4f" stroke-width="7"/>
+    <circle cx="60" cy="99" r="3" fill="#c5a878" stroke="none"/>
+  </g>
+  <text x="310" y="615" fill="#25241f" font-family="Georgia,serif" font-size="47" font-weight="700" letter-spacing="-2">Mishie’s</text>
+  <text x="313" y="647" fill="#2e4c46" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="5">ONE STOP</text>
+  <text x="720" y="604" fill="#6d6a60" font-family="Georgia,serif" font-size="18" font-style="italic">A little more distinctive and boutique.</text>
+  <text x="720" y="633" fill="#6d6a60" font-family="Arial,sans-serif" font-size="13">A single-line M with a coral thread flourish.</text>
+  <!-- direction 3 -->
+  <rect x="72" y="743" width="1056" height="240" rx="8" fill="#263b3b"/>
+  <text x="103" y="783" fill="#c5c9bd" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">03  /  THE PATCH STUDIO</text>
+  <g transform="translate(144 821)">
+    <path d="M13 15q0-10 10-10h83q10 0 10 10v83q0 10-10 10H23q-10 0-10-10z" fill="#e7bd72"/>
+    <path d="M22 22h65v62H22z" fill="none" stroke="#263b3b" stroke-width="2"/>
+    <text x="54.5" y="67" text-anchor="middle" fill="#263b3b" font-family="Georgia,serif" font-size="42" font-weight="700">M</text>
+    <path d="M96 21l13-13" stroke="#f26d4f" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="310" y="883" fill="#fffaf1" font-family="Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-2">Mishie’s</text>
+  <text x="313" y="915" fill="#e7bd72" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="5">ONE STOP</text>
+  <text x="720" y="872" fill="#eee9dc" font-family="Georgia,serif" font-size="18" font-style="italic">Confident, versatile, and easy to apply.</text>
+  <text x="720" y="901" fill="#c5c9bd" font-family="Arial,sans-serif" font-size="13">A compact patch-shaped stamp for labels and socials.</text>
+  <text x="72" y="1036" fill="#777267" font-family="Arial,sans-serif" font-size="12">Concept sheet only · Select a direction before final polish and website use.</text>
+</svg>

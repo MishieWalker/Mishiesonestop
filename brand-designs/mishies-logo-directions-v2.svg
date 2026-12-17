@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1180" viewBox="0 0 1500 1180">
+<defs>
+ <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f58a67"/><stop offset="1" stop-color="#d95647"/></linearGradient>
+ <linearGradient id="sage" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#527b68"/><stop offset="1" stop-color="#263f3a"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0cd85"/><stop offset="1" stop-color="#dc9f54"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#33291e" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1500" height="1180" fill="#f4f1e9"/>
+<text x="82" y="72" fill="#77756c" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3.4">MISHIE'S ONESTOP  /  IDENTITY EXPLORATIONS</text>
+<text x="82" y="132" fill="#262923" font-family="Georgia,serif" font-size="39">A little more character. A lot more you.</text>
+<text x="82" y="166" fill="#77756c" font-family="Arial,sans-serif" font-size="14">Three polished directions for a custom patch, apparel and art studio.</text>
+<!-- Direction 01 -->
+<rect x="72" y="203" width="1356" height="282" rx="15" fill="#fffdf8" filter="url(#shadow)"/>
+<text x="105" y="242" fill="#7a786f" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.3">01  /  UNDER ONE ROOF</text>
+<g transform="translate(116 274)" filter="url(#shadow)">
+ <path d="M22 65 113 6l91 59" fill="none" stroke="#263f3a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M44 62v94q0 17 17 17h105q17 0 17-17V62" fill="url(#coral)" stroke="#263f3a" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M58 76v76q0 9 9 9h91q9 0 9-9V76" fill="none" stroke="#ffe8c8" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+ <path d="M90 133c0-20 31-36 31-36s31 16 31 36c0 14-13 24-31 24s-31-10-31-24z" fill="#f6e7c9"/>
+ <path d="m121 107 5 15 15 1-12 9 4 15-12-8-12 8 4-15-12-9 15-1z" fill="#d96b4f"/>
+ <path d="M21 62 113 3l91 59" fill="none" stroke="#e9bd72" stroke-width="2" stroke-dasharray="1 11" stroke-linecap="round"/>
+ <circle cx="30" cy="58" r="5" fill="#d9634e"/><circle cx="198" cy="58" r="5" fill="#d9634e"/>
+</g>
+<text x="387" y="349" fill="#263f3a" font-family="Georgia,serif" font-weight="700" font-size="61" letter-spacing="-2.2">Mishie's</text>
+<text x="392" y="395" fill="#d9634e" font-family="Arial,sans-serif" font-weight="800" font-size="31" letter-spacing="1.6">OneStop</text>
+<line x1="392" y1="414" x2="720" y2="414" stroke="#d8d0c1"/>
+<text x="392" y="438" fill="#686b61" font-family="Arial,sans-serif" font-size="14" letter-spacing=".7">Custom Patches, Apparel &amp; Art — Under One Roof.</text>
+<text x="990" y="355" fill="#77756c" font-family="Georgia,serif" font-size="19" font-style="italic">The signature choice</text>
+<text x="990" y="386" fill="#77756c" font-family="Arial,sans-serif" font-size="13">A little workshop house built around</text><text x="990" y="407" fill="#77756c" font-family="Arial,sans-serif" font-size="13">a dimensional patch and star.</text>
+<!-- Direction 02 -->
+<rect x="72" y="510" width="1356" height="282" rx="15" fill="#e8e9df"/>
+<text x="105" y="549" fill="#73776c" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.3">02  /  THE CREATIVE CREST</text>
+<g transform="translate(124 571)" filter="url(#shadow)">
+ <path d="M110 3 205 39v60c0 58-38 93-95 117C53 192 15 157 15 99V39z" fill="url(#sage)"/>
+ <path d="M110 17 191 48v50c0 46-28 75-81 98-53-23-81-52-81-98V48z" fill="none" stroke="#e9c77e" stroke-width="2.5" stroke-dasharray="2 8" stroke-linecap="round"/>
+ <path d="M73 133V75h13l24 29 24-29h13v58h-15V97l-22 26-22-26v36z" fill="#fff8e9"/>
+ <path d="M35 54 16 31M185 54l19-23" stroke="#e98763" stroke-width="6" stroke-linecap="round"/>
+ <path d="m110 33 4 11 12 1-9 7 3 12-10-7-10 7 3-12-9-7 12-1z" fill="#edbf6f"/>
+ <circle cx="36" cy="95" r="4" fill="#edbf6f"/><circle cx="184" cy="95" r="4" fill="#edbf6f"/>
+</g>
+<text x="387" y="655" fill="#263f3a" font-family="Georgia,serif" font-weight="700" font-size="59" letter-spacing="-2.2">Mishie's</text>
+<text x="392" y="700" fill="#bd6b4d" font-family="Arial,sans-serif" font-weight="800" font-size="30" letter-spacing="1.7">OneStop</text>
+<line x1="392" y1="718" x2="720" y2="718" stroke="#c9cbbc"/>
+<text x="392" y="743" fill="#60675f" font-family="Arial,sans-serif" font-size="14" letter-spacing=".7">Custom Patches, Apparel &amp; Art — Under One Roof.</text>
+<text x="990" y="660" fill="#59665b" font-family="Georgia,serif" font-size="19" font-style="italic">Craft with a little heritage</text>
+<text x="990" y="691" fill="#6e756a" font-family="Arial,sans-serif" font-size="13">A stitched crest for a more established,</text><text x="990" y="712" fill="#6e756a" font-family="Arial,sans-serif" font-size="13">premium maker identity.</text>
+<!-- Direction 03 -->
+<rect x="72" y="817" width="1356" height="282" rx="15" fill="#2c3936"/>
+<text x="105" y="856" fill="#c8c8b7" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2.3">03  /  THE COLORFUL MAKER</text>
+<g transform="translate(126 881)" filter="url(#shadow)">
+ <path d="M22 71 111 5l91 66-25 104H47z" fill="#f0ca7e"/>
+ <path d="m22 71 89-66 91 66" fill="none" stroke="#f26e53" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M49 75h125l-20 83H69z" fill="#f4eee0"/>
+ <path d="M63 143V94h10l22 26 22-26h10v49h-13v-28l-19 22-19-22v28z" fill="#315047"/>
+ <path d="M139 110c16-13 31-2 23 10-5 8-19 6-20-3-1-7 8-10 15-8" fill="none" stroke="#e56d52" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="40" cy="59" r="4" fill="#f8f1dc"/><circle cx="184" cy="59" r="4" fill="#f8f1dc"/>
+ <path d="m111 20 4 10 11 1-9 7 3 11-9-6-9 6 3-11-9-7 11-1z" fill="#e46d52"/>
+</g>
+<text x="387" y="963" fill="#fff9e9" font-family="Georgia,serif" font-weight="700" font-size="59" letter-spacing="-2.2">Mishie's</text>
+<text x="392" y="1008" fill="#edbf6f" font-family="Arial,sans-serif" font-weight="800" font-size="30" letter-spacing="1.7">OneStop</text>
+<line x1="392" y1="1026" x2="720" y2="1026" stroke="#68746c"/>
+<text x="392" y="1051" fill="#d9d9cc" font-family="Arial,sans-serif" font-size="14" letter-spacing=".7">Custom Patches, Apparel &amp; Art — Under One Roof.</text>
+<text x="990" y="964" fill="#f0cb83" font-family="Georgia,serif" font-size="19" font-style="italic">Bright, creative, and ownable</text>
+<text x="990" y="995" fill="#d2d4c8" font-family="Arial,sans-serif" font-size="13">An angular patch-house symbol that</text><text x="990" y="1016" fill="#d2d4c8" font-family="Arial,sans-serif" font-size="13">brings textile craft and art together.</text>
+</svg>
