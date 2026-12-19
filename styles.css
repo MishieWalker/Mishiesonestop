@@ -99,3 +99,45 @@
 .feature-image img{object-fit:contain!important;object-position:center!important;background:transparent!important;mix-blend-mode:normal!important;transform:none!important}
 .product-sublimation .mini-product-photo{width:min(90%,260px)!important;height:86%!important}/* Match the PVC product card and detail panel to the light product-card background. */
 .product-pvc .product-art,.product-feature-pvc .feature-image{background:#e7edf1!important}
+/* Clear product request paths and the new merch and digital service pages. */
+.nav{gap:clamp(10px,1.2vw,18px);font-size:10px;white-space:nowrap}
+.trust-strip a{color:inherit;text-decoration:none;font-weight:700;white-space:nowrap}
+.trust-strip a:hover{opacity:.65}
+.footer-pages{display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center;padding:24px 0 20px;border-bottom:1px solid #ffffff24}
+.footer-pages a{font-size:12px;line-height:1.5;white-space:nowrap}
+.footer-pages a:hover,.social-row a:hover{color:#d5bd91}
+.social-row{display:flex;align-items:center;flex-wrap:wrap;gap:14px 24px;padding:20px 0}
+.social-row a{font-size:12px;white-space:nowrap}
+.options-section{background:#fffefa}
+.options-group{margin-top:36px}
+.options-group>h3{font:700 18px var(--display);color:#173b5d;margin:0 0 16px}
+.option-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.option-grid-two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.option-card{background:#f6f4ee;border:1px solid #e5e1d8;padding:14px 14px 18px}
+.option-card img{display:block;width:100%;height:auto;aspect-ratio:1.5;object-fit:contain;margin-bottom:12px}
+.option-card h4{font:700 14px var(--display);color:#173b5d;margin:0 0 7px}
+.option-card p,.merch-card p,.digital-service-card p{font-size:12px;line-height:1.75;color:#6b6e6e;margin:0}
+.quote-routes{background:#fffefa}
+.quote-path-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.quote-path-card{position:relative;background:#f6f4ee;padding:28px 24px 24px;border:1px solid #e5e1d8;display:flex;flex-direction:column;align-items:flex-start}
+.path-number{font-size:10px;letter-spacing:.14em;color:#ad755d;font-weight:700}
+.quote-path-card h3{font:700 22px var(--display);color:#173b5d;margin:20px 0 9px}
+.quote-path-card p{font-size:12px;line-height:1.75;color:#6b6e6e;min-height:63px;margin:0 0 20px}
+.quote-path-card .button{margin-top:auto;min-width:0;width:100%}
+.contact-email{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:28px;font-size:12px;color:#686b6d}
+.contact-email a{color:#173b5d;font-weight:700}
+.merch-catalog{background:#fffefa}
+.merch-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.merch-card{background:#f6f4ee;padding:14px 14px 20px;border:1px solid #e5e1d8}
+.merch-art{height:210px;background:#e7edf1;display:grid;place-items:center;margin-bottom:16px}
+.merch-art svg{width:84%;height:84%}
+.merch-card h3,.digital-service-card h3{font:700 18px var(--display);color:#173b5d;margin:0 0 8px}
+.digital-services{background:#fffefa}
+.digital-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.digital-service-card{background:#f6f4ee;padding:24px;border:1px solid #e5e1d8}
+.digital-art{height:175px;background:#e7edf1;display:grid;place-items:center;margin-bottom:18px}
+.digital-art svg{height:85%;width:auto;max-width:90%}
+.digital-service-card .feature-list{margin-top:18px}
+.digital-note{margin-top:20px;padding:18px 22px;background:#e7edf1;color:#425463;font-size:12px;line-height:1.7}
+@media(max-width:900px){.merch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.option-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quote-path-grid{grid-template-columns:1fr}.quote-path-card p{min-height:0}}
+@media(max-width:650px){.footer-pages{gap:16px 22px;justify-content:flex-start}.footer-pages a{font-size:13px}.social-row{gap:15px 20px}.social-row>span:first-child{flex-basis:100%}.option-grid,.option-grid-two,.digital-service-grid,.merch-grid{grid-template-columns:1fr}.option-grid-two{max-width:none}.contact-email{flex-direction:column}.merch-art{height:220px}}
